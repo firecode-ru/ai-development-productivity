@@ -1,0 +1,17 @@
+﻿study,report,author,year,setting,sample,metric,design,risk,g,var,url
+P001,R001,Yeverechyahu et al.,2025,Open-Source,Experienced,commits,Natural Experiment,Moderate,0.1780466325971516,0.0005429227919406334,https://doi.org/10.48550/arXiv.2409.08379
+P001,R002,Yeverechyahu et al.,2025,Open-Source,Experienced,commits,Natural Experiment,Moderate,0.1461884205137874,0.0008012021016463351,https://doi.org/10.48550/arXiv.2409.08379
+P002,R001,Weber et al.,2024,Laboratory,Mixed,time,RCT,High,1.70650044563309,0.1023363285613736,https://doi.org/10.1145/3661145
+P003,R001,Paradis et al.,2024,Enterprise,Experienced,time,RCT,Some concerns,0.2997215041681863,0.04349869919054325,https://doi.org/10.48550/arXiv.2410.12944
+P004,R001,Kazemitabaar et al.,2023,Laboratory,Students,time,RCT,High,1.540294062325987,0.07527287908397251,https://doi.org/10.1145/3544548.3580919
+P005,R001,Nam et al.,2024,Laboratory,Mixed,time,RCT,High,0.03870655118673674,0.03127340932976205,https://doi.org/10.1145/3597503.3639187
+P006,R001,Shihab et al.,2025,Laboratory,Students,time,RCT,High,0.814773463606111,0.133192789849835,https://doi.org/10.1145/3702652.3744219
+P007,R001,Piscitelli et al.,2024,Laboratory,Students,time,RCT,High,0.6967238519209845,0.06903955905098927,https://doi.org/10.1145/3702163.3702168
+P008,R001,Becker et al.,2025,Open-Source,Experienced,time,RCT,Some concerns,-0.3571190004339804,0.007821816104672667,https://doi.org/10.48550/arXiv.2507.09089
+P009,R001,Xu et al.,2025,Open-Source,Experienced,commits,Natural Experiment,Moderate,0.03936528334163166,0.0004687617236015003,https://doi.org/10.48550/arXiv.2510.10165
+P010,R001,Cui et al.,2025,Enterprise,Experienced,commits,RCT,High,0.1164435243408345,0.002293010536420153,https://dx.doi.org/10.2139/ssrn.4945566
+P010,R002,Cui et al.,2025,Enterprise,Experienced,commits,RCT,High,-0.01684133147423014,0.01310491820701393,https://dx.doi.org/10.2139/ssrn.4945566
+P011,R001,Xu et al.,2021,Laboratory,Mixed,time,RCT,High,0.1215834199273584,0.008537214101700137,https://doi.org/10.1145/3487569
+P012,R001,He et al.,2025,Open-Source,Students,commits,Quasi-Experiment,Serious,0.0002026133581415057,1.117645407131118e-07,https://doi.org/10.48550/arXiv.2511.04427
+P013,R001,Gambacorta et al.,2024,Enterprise,Experienced,lines,Quasi-Experiment,Moderate,0.2057927596459503,0.004128594438366493,https://www.bis.org/publ/work1208.pdf
+P014,R001,Peng et al.,2023,Laboratory,Experienced,time,RCT,High,0.7725480966262062,0.06140593258286267,https://doi.org/10.48550/arXiv.2302.06590

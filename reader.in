@@ -1,0 +1,79 @@
+<!doctype html><html lang="ru"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Firecode Research · Когда ИИ ускоряет разработку?</title>
+<link rel="canonical" href="https://firecode-ru.github.io/ai-development-productivity/">
+<meta name="description" content="Когда ИИ ускоряет разработку ПО, а когда добавляет работу. Повторный анализ 14 исследований и калькулятор трудозатрат до приёмки от Firecode.">
+<meta property="og:title" content="Пишем быстрее. Сдаём раньше? Исследование Firecode">
+<meta property="og:url" content="https://firecode-ru.github.io/ai-development-productivity/">
+<style>header a{color:inherit;text-decoration:none}header a:hover{text-decoration:underline}#calculator{scroll-margin-top:16px}
+*{box-sizing:border-box}body{max-width:1070px;margin:auto;padding:28px 25px 60px;background:#f4f3ef;color:#14293b;font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}header,.row,.tabs{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #acb6bd;padding-bottom:15px}header b{font-size:22px;letter-spacing:-.7px}em{color:#bc392d;font-style:normal}small,.hint,footer{font-size:14px;color:#536372}h1,h2,p{margin:0 0 16px}h1{font-size:clamp(34px,5.3vw,60px);letter-spacing:-.045em;line-height:1.04;margin-top:30px;max-width:950px}h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.03em;line-height:1.13}p{max-width:840px}a{color:#126454;text-underline-offset:3px}section{padding:26px;margin:22px 0;border-radius:20px;background:#fff}
+.positive{color:#00765f}.negative{color:#b63122}.scenario,.two{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:21px 0}.card{background:white;border-radius:16px;padding:20px;min-width:0}.card strong{display:block;font-size:clamp(32px,4vw,47px);letter-spacing:-.05em;line-height:1.22}.card b{display:block;font-size:17px;margin:10px 0 5px}.card p{font-size:15px;line-height:1.42}.card a{font-size:14px}.card small{display:block}button,select{font:inherit;font-size:14px;cursor:pointer;background:white;border-radius:9px;border:1px solid #c0cbd0;padding:9px 13px;color:inherit;max-width:100%}button[aria-pressed=true]{background:#152c3e;color:white;border-color:#152c3e}.two{grid-template-columns:1.1fr 1fr;gap:28px}.two label{display:flex;justify-content:space-between;align-items:center;font-size:15px;gap:8px}.two input{accent-color:#036c5c;width:100%;margin:12px 0 17px}.two output{font-weight:bold;white-space:nowrap}#sum{padding:20px;background:#142b3d;color:#fff;border-radius:14px;align-self:start}#sum small{color:#c6d4df}#total{font-size:36px;font-weight:650;letter-spacing:-1.3px;line-height:1.18;margin:10px 0 16px}#diff{font-weight:600}#gate{line-height:1.4;margin-top:12px}.tabs{justify-content:flex-start;gap:7px;margin-bottom:16px}.axis,.band{display:grid;grid-template-columns:200px 1fr 190px;gap:15px;align-items:center}.axis{font-size:13px;color:#536372}.band{border-bottom:1px solid #e3e8ea;min-height:62px;font-size:15px}.scale,.range{position:relative;height:39px;background:linear-gradient(to right,transparent 24.7%,#acbac4 24.7%,#acbac4 25.1%,transparent 25.1%)}.scale span{position:absolute;top:8px;transform:translateX(-50%);white-space:nowrap}.range i,.range b{position:absolute;display:block;top:19px;height:3px;background:#127965;border-radius:4px}.range b{height:13px;width:13px;top:14px;transform:translateX(-50%)}.range .cross{background:#516474}.band div:last-child{text-align:right}.band small{display:block}.note{margin:16px 0 0}summary{cursor:pointer;font-weight:600;margin:12px 0}li{margin:7px 0;font-size:14px}.last{margin-bottom:0}footer{margin-top:24px}
+@media(max-width:760px){body{padding:18px 13px}section{padding:18px 14px}.scenario,.two{grid-template-columns:1fr;gap:9px}.card{padding:16px}.card strong{float:right;margin-left:10px}.card p{margin-bottom:6px}.axis{display:block;margin:0 10px}.band{grid-template-columns:1fr auto;gap:0;min-height:85px}.range{grid-column:1/3;grid-row:2;margin:0 10px}.band div:last-child{font-size:14px}.band small{font-size:12px}.band div:first-child{max-width:170px}.tabs button{padding:8px}#total{font-size:30px}.two label{font-size:14px}}
+</style>
+<header><b><a href="https://github.com/firecode-ru/ai-development-productivity">Firecode<em>.</em> Research</a></b><small>Производительность разработки · 21 декабря 2026</small></header>
+<h1>Пишем быстрее. Сдаём раньше?</h1>
+<p>Три эксперимента дали разный ответ на вопрос, сколько времени ИИ экономит разработчику. Знак минус означает меньше времени на задачу, плюс — больше.</p>
+<div class="scenario">
+<div class="card"><strong class="positive">−55,8%</strong><small>GitHub Copilot · 2022</small><b>Сервер с нуля</b><p>HTTP-сервер на JavaScript. Среди завершивших задание время сократилось со 161 до 71 минуты. 70 человек закончили задание и опрос.</p><a href="https://arxiv.org/pdf/2302.06590">Эксперимент Peng и др.</a></div>
+<div class="card"><strong class="positive">−21%</strong><small>Google · 2024</small><b>Чужой код</b><p>96 инженеров, одна задача с тестами. После поправок оценка неточная. От 40% экономии до 3% дополнительного времени.</p><a href="https://arxiv.org/pdf/2410.12944">Эксперимент Paradis и др.</a></div>
+<div class="card"><strong class="negative">+19%</strong><small>METR · начало 2025</small><b>Знакомый проект</b><p>16 опытных разработчиков решали 246 задач. Работа занимала больше времени, хотя участникам казалось, что они экономят 20%.</p><a href="https://arxiv.org/pdf/2507.09089">Эксперимент Becker и др.</a></div>
+</div>
+<p class="hint">Это отдельные эксперименты с разными людьми, задачами и инструментами. В <a href="https://metr.org/blog/2026-02-24-uplift-update/">следующей волне METR</a> оценки у прежних и новых участников составили −18% и −4%. Обе совместимы с отсутствием эффекта. Авторы предупреждают о смещении отбора.</p>
+<section id="calculator"><h2>Сколько времени сэкономит команда</h2>
+<p>Задайте свои условия. Расчёт складывает трудозатраты всех участников до приёмки. Время ожидания в очереди сюда не входит.</p>
+<div class="two"><div>
+<label for="hours">Вся задача без ИИ <output id="h"></output></label><input id="hours" type="range" min="1" max="40" step="1" value="8">
+<label for="share">Доля работы над кодом <output id="s"></output></label><input id="share" type="range" min="0" max="100" step="5" value="25">
+<label for="save">Экономия времени на коде <output id="v"></output></label><input id="save" type="range" min="-50" max="100" step="5" value="30">
+<label for="extra">Дополнительно на запросы, ревью и правки <output id="e"></output></label><input id="extra" type="range" min="0" max="240" step="5" value="60">
+<button id="reset">Вернуть пример</button></div>
+<div id="sum" aria-live="polite"><small>Всего с ИИ, человеко-часы</small><div id="total"></div><div id="diff"></div><div id="gate"></div></div></div>
+<p class="hint last">Пример условный. Экономия относится только ко времени написания кода. Учитывайте лишь дополнительные расходы времени по сравнению с обычной работой. Если уже включили их в оценку экономии, не учитывайте дважды.</p></section>
+<section><h2>Что изменится, если убрать лабораторные задачи?</h2>
+<p>Пересчёт по 14 исследованиям. Справа от нуля — преимущество ИИ, слева — работы без ИИ. Точки показывают стандартизированный эффект g, отрезки — 95%-е доверительные интервалы. <b>Это не проценты.</b></p>
+<div class="tabs"><button data-tab="0">Условия работы</button><button data-tab="1">Тип метрики</button><button data-tab="2">Устойчивость</button></div>
+<div class="axis"><div></div><div class="scale"><span style="left:0">−0,5</span><span style="left:25%">0</span><span style="left:50%">0,5</span><span style="left:75%">1</span><span style="left:100%">1,5</span></div></div>
+<div id="bands"></div><p class="note" id="comment"></p>
+<details><summary>Посмотреть все 14 исследований</summary><ol id="source"></ol></details>
+<p class="hint last">В расчёте Firecode несколько оценок одной работы объединены. Сохранена классификация авторов. В лабораторной группе все семь работ измеряют время и имеют высокий риск смещения. Вне лабораторий только две из семи работ измеряли время. Сравнение групп не выделяет влияние условий отдельно от метрик и участников.</p>
+</section>
+<section><h2>Как меняется результат ближе к релизу</h2>
+<p>В наблюдательном исследовании более 500 тысяч разработчиков совокупный прирост при переходе к автономным агентам оценили в <b>240% для коммитов, 80% для проектов и 30% для выпусков</b>. Это разные виды результата, и по ним нельзя рассчитать экономию рабочего времени. <a href="https://www.nber.org/papers/w35275">NBER, 2026</a>.</p>
+<p class="last">Для проверки в своей команде сравните похожие задачи по суммарному времени автора и проверяющих, сроку до приёмки и числу возвратов после выпуска. Отдельно покажите незавершённые задачи.</p></section>
+<footer><p><a href="https://github.com/firecode-ru/ai-development-productivity">Исследование на GitHub</a> · <a href="https://github.com/firecode-ru/ai-development-productivity/blob/main/METHODOLOGY.md">Методика</a> · <a href="https://github.com/firecode-ru/ai-development-productivity/blob/main/effects.csv">Данные</a> · <a href="https://firecode.ru/">Firecode</a></p>Повторный анализ Firecode по <a href="https://arxiv.org/abs/2605.04779">Maier и соавторам</a> и их <a href="https://github.com/SM2982/MetaanalysisGenAICoding/tree/cad877439904099eb3da1b1ff994c55d730c556c">открытым данным</a>. Исходный поиск до 5 декабря 2025 года. Более новые исследования показаны отдельно. Данные сотрудников Firecode не использовались.</footer>
+<script>
+const data=/*DATA*/, $=s=>document.getElementById(s),fmt=(x,n=1)=>x.toLocaleString('ru-RU',{maximumFractionDigits:n}),text=(tag,txt,c)=>{const a=document.createElement(tag);a.textContent=txt;if(c)a.className=c;return a}
+function calc(){
+ const h=+$('hours').value,s=+$('share').value,v=+$('save').value,e=+$('extra').value
+ const saved=h*60*s*v/10000,delta=e-saved,mins=60*h+delta
+ $('h').textContent=h+' ч';$('s').textContent=s+'%';$('v').textContent=v+'%';$('e').textContent=e+' мин'
+ $('total').textContent=Math.floor(mins/60)+' ч '+fmt(mins%60,2)+' мин'
+ $('diff').textContent=Math.abs(delta)<.00001?'Время не изменилось':(delta>0?'Дольше на ':'Быстрее на ')+fmt(Math.abs(delta),2)+' мин ('+fmt(Math.abs(delta)*100/(60*h),2)+'%)'
+ $('gate').textContent=saved>0?'На написании кода выиграли '+fmt(saved,2)+' мин. При таких же дополнительных затратах на проверку экономия исчезнет.':saved===0?'Времени на коде не сэкономили.':'На код ушло на '+fmt(-saved,2)+' мин больше ещё до проверки.'
+}
+document.querySelectorAll('input').forEach(t=>t.oninput=calc)
+$('reset').onclick=()=>{document.querySelectorAll('input').forEach(t=>t.value=t.defaultValue);calc()};calc()
+const views=[
+[[['all','Все работы'],['lab','Лаборатория'],['outside','Вне лаборатории']],'Если оставить только компании и открытые проекты, средняя оценка близка к нулю. Разброс допускает и выигрыш, и замедление.'],
+[[['time','Время на задачу'],['throughput','Коммиты или строки']],'Из девяти исследований времени семь проведены в лаборатории. Различия выборок не позволяют приписать расхождение только типу метрики.'],
+[[['outside','Вне лаборатории'],['outside_except_METR','Без METR'],['outside_except_google','Без Google'],['lower_risk','Ниже риск смещения'],['experienced','Опытные участники']],'Первые три строки относятся к компаниям и открытым проектам. Последние две группы отобраны из всех 14 работ. При исключении любой одной работы вне лаборатории интервал для оставшихся шести включает ноль.']]
+function draw(i){
+ document.querySelectorAll('[data-tab]').forEach(t=>t.setAttribute('aria-pressed',String(+t.dataset.tab===i)))
+ $('bands').replaceChildren()
+ for(let [key,name]of views[i][0]){
+  let s=data.stats[key],[lo,hi]=s.modified_KH,cl=lo<=0&&hi>=0?'cross':''
+  let line=text('div','','band'),a=text('div',name),r=text('div','','range'),b=text('div','g = '+fmt(s.g,3)),bar=text('i','',cl),pt=text('b','',cl)
+  a.append(text('small','Работ — '+s.k));b.append(text('small',fmt(lo,3)+' … '+fmt(hi,3)))
+  bar.style.left=(lo+.5)*50+'%';bar.style.width=(hi-lo)*50+'%';pt.style.left=(s.g+.5)*50+'%';r.append(bar,pt);line.append(a,r,b);$('bands').append(line)
+ }
+ $('comment').textContent=views[i][1]
+}
+document.querySelectorAll('[data-tab]').forEach(t=>t.onclick=()=>draw(+t.dataset.tab));draw(0)
+let seen=new Set()
+for(let r of data.rows){
+ if(seen.has(r.study))continue
+ seen.add(r.study)
+ let a=text('a',r.author+' ('+r.year+')');a.href=r.url
+ let li=text('li','');li.append(a,document.createTextNode(' · '+({time:'время',lines:'строки',commits:'коммиты'})[r.metric]+' · '+({Laboratory:'лаборатория',Enterprise:'компания','Open-Source':'открытый проект'})[r.setting]));$('source').append(li)
+}
+</script></html>
