@@ -1,0 +1,14 @@
+<figure id="model" hidden>
+<h3>Какой прогноз дешевле при ваших условиях?</h3>
+<label for="wave">Группа задач</label>
+<select id="wave"><option value="late">Поздняя волна · 460 задач</option><option value="early">Первая волна · 136 задач</option><option value="late_new">Поздняя · новые участники · 389 задач</option><option value="late_returning">Поздняя · вернувшиеся · 71 задача</option></select>
+<div class="row"><label for="ratio">Цена часа перерасхода к цене часа резерва</label><output id="mult" for="ratio">2×</output></div>
+<input type="range" min="0.5" max="4" step=".05" value="2" id="ratio">
+<div class="ends"><span>0,5×</span><button id="same">Одинаковая цена</button><button id="twice">Вдвое дороже</button><span>4×</span></div>
+<p class="small">Умножаем незапланированные минуты на выбранный коэффициент и добавляем неиспользованный запас. Показываем условные минуты потерь на задачу. Чем меньше, тем лучше.</p>
+<div aria-live="polite">
+<div class="row"><span>Оценка с ИИ</span><b id="valA"></b></div><div class="bar"><i class="a" id="barA"></i></div>
+<div class="row"><span>Оценка без ИИ</span><b id="valB"></b></div><div class="bar"><i class="b" id="barB"></i></div>
+<p id="which"></p></div>
+<figcaption id="boundary"></figcaption>
+</figure>
